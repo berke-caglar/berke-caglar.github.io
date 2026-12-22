@@ -1,4 +1,4 @@
-parca.mp3, nota-*.mp3 ve radyo.mp3 bu site için bestelendi ve tools/muzik.mjs ile üretildi.
+Bu klasördeki parça ve bütün sesler bu site için bestelendi ve tools/muzik.mjs ile üretildi.
 Piyano kayıtları: Salamander Grand Piano V3, Alexander Holm.
 Lisans: CC BY 3.0, https://creativecommons.org/licenses/by/3.0/
-Kayıtlar seçilip karıştırıldı, süzgeç ve yankı eklendi.
+Kayıtlar seçilip karıştırıldı, uzatıldı, süzgeç ve yankı eklendi.
